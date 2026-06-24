@@ -1,0 +1,685 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BLINKO - Legal Terms & Privacy Policy</title>
+  <!-- Google Fonts Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --primary: #E8622A;
+      --primary-hover: #d25321;
+      --primary-light: #FFF0EA;
+      --bg: #FFF8F5;
+      --card-bg: #FFFFFF;
+      --text: #1A1A1A;
+      --text-secondary: #8E7D77;
+      --border: #FBE6DE;
+      --success: #22C55E;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html,
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Container */
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      background-color: var(--card-bg);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 4px 20px rgba(232, 98, 42, 0.03);
+    }
+
+    .header-content {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 16px 0;
+      text-align: center;
+    }
+
+    @media (min-width: 768px) {
+      .header-content {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 20px 0;
+        text-align: left;
+      }
+    }
+
+    .logo-container {
+      text-decoration: none;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .logo-container {
+        align-items: flex-start;
+      }
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--primary);
+      letter-spacing: 2px;
+      line-height: 1.2;
+    }
+
+    .tagline {
+      font-size: 11px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      letter-spacing: 1px;
+      margin-top: 2px;
+      text-transform: uppercase;
+    }
+
+    /* Navigation Tabs */
+    nav {
+      margin-top: 14px;
+      display: flex;
+      gap: 10px;
+      background: var(--bg);
+      padding: 4px;
+      border-radius: 50px;
+      border: 1px solid var(--border);
+    }
+
+    @media (min-width: 768px) {
+      nav {
+        margin-top: 0;
+      }
+    }
+
+    .nav-tab {
+      border: none;
+      background: transparent;
+      font-family: 'Poppins', sans-serif;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-secondary);
+      padding: 8px 18px;
+      border-radius: 50px;
+      cursor: pointer;
+      text-decoration: none;
+      transition: all 0.25s ease;
+      display: inline-block;
+    }
+
+    .nav-tab:hover {
+      color: var(--primary);
+    }
+
+    .nav-tab.active {
+      background-color: var(--primary);
+      color: #FFFFFF;
+      box-shadow: 0 4px 10px rgba(232, 98, 42, 0.25);
+    }
+
+    /* Hero Banner */
+    .hero {
+      background: linear-gradient(135deg, var(--primary-light) 0%, #FFFDFD 100%);
+      padding: 40px 0;
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 8px;
+    }
+
+    .hero p {
+      font-size: 14px;
+      color: var(--text-secondary);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* Main Content Area */
+    .content-wrapper {
+      padding: 40px 0 80px 0;
+    }
+
+    .legal-content {
+      background-color: var(--card-bg);
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      padding: 24px;
+      box-shadow: 0 6px 24px rgba(232, 98, 42, 0.02);
+      display: none;
+    }
+
+    .legal-content.active {
+      display: block;
+      animation: fadeIn 0.4s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Policy styling */
+    .section-title {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--primary-light);
+    }
+
+    .subsection {
+      margin-bottom: 30px;
+    }
+
+    .subsection h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .subsection h3 span.num {
+      background-color: var(--primary-light);
+      color: var(--primary);
+      font-size: 12px;
+      font-weight: 800;
+      width: 24px;
+      height: 24px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .subsection p {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: 12px;
+      text-align: justify;
+    }
+
+    .subsection ul {
+      list-style-position: inside;
+      margin-left: 10px;
+      margin-bottom: 12px;
+    }
+
+    .subsection li {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    .highlight-box {
+      background-color: var(--primary-light);
+      border-left: 4px solid var(--primary);
+      padding: 16px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+    }
+
+    .highlight-box p {
+      color: var(--text) !important;
+      font-size: 13px;
+      font-weight: 500;
+      margin-bottom: 0 !important;
+    }
+
+    /* Contact Details Card */
+    .contact-card {
+      background: linear-gradient(135deg, #FFFFFF 0%, var(--primary-light) 100%);
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      padding: 24px;
+      margin-top: 30px;
+      text-align: center;
+    }
+
+    .contact-card h4 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .contact-card p {
+      font-size: 13px;
+      color: var(--text-secondary);
+      margin-bottom: 14px;
+    }
+
+    .contact-btn {
+      display: inline-block;
+      background-color: var(--primary);
+      color: #FFFFFF;
+      text-decoration: none;
+      padding: 12px 28px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: 700;
+      box-shadow: 0 4px 12px rgba(232, 98, 42, 0.2);
+      transition: all 0.25s ease;
+    }
+
+    .contact-btn:hover {
+      background-color: var(--primary-hover);
+      box-shadow: 0 6px 16px rgba(232, 98, 42, 0.35);
+      transform: translateY(-1px);
+    }
+
+    /* Footer */
+    footer {
+      background-color: var(--card-bg);
+      border-top: 1px solid var(--border);
+      padding: 30px 0;
+      text-align: center;
+      margin-top: auto;
+    }
+
+    footer p {
+      font-size: 12px;
+      color: var(--text-secondary);
+      margin-bottom: 6px;
+    }
+
+    footer a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-content">
+      <a href="/" class="logo-container">
+        <span class="logo">BLINKO</span>
+        <span class="tagline">Delivering Village to Your Door</span>
+      </a>
+      <nav>
+        <button onclick="switchTab('privacy')" id="btn-privacy" class="nav-tab">Privacy Policy</button>
+        <button onclick="switchTab('terms')" id="btn-terms" class="nav-tab">Terms of Service</button>
+        <button onclick="switchTab('contact')" id="btn-contact" class="nav-tab">Contact Us</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <div class="hero">
+    <div class="container">
+      <h1 id="hero-title">Privacy Policy</h1>
+      <p id="hero-subtitle">Effective Date: June 2026 | Last Updated: June 2026</p>
+    </div>
+  </div>
+
+  <!-- Content Section -->
+  <div class="container content-wrapper">
+
+    <!-- PAGE 1: PRIVACY POLICY -->
+    <div id="content-privacy" class="legal-content">
+      <h2 class="section-title">Privacy Policy</h2>
+
+      <div class="subsection">
+        <h3><span class="num">1</span>Introduction</h3>
+        <p>Welcome to BLINKO ("App"), a hyperlocal delivery platform owned and operated by ZenX ("Company", "we", "us",
+          or "our"), headed by Trinayan Mahanta. BLINKO is dedicated to connecting customers, vendors, and delivery
+          partners in India to enable the swift transport of local goods, groceries, and fresh produce directly from
+          villages and local sellers to your doorstep.</p>
+        <p>This Privacy Policy describes how we collect, use, process, store, and share your personal data when you use
+          any of our three dedicated mobile applications (the Customer App, the Vendor App, and the Delivery Partner
+          App) or our related services. By accessing or using BLINKO, you consent to the collection and use of your
+          information as outlined in this policy.</p>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">2</span>Information We Collect</h3>
+        <p>To provide our hyperlocal services effectively, we collect different types of information from our users
+          depending on their app profile:</p>
+        <ul>
+          <li><strong>Personal Information:</strong> We collect your name, phone number, and email address during
+            registration to verify accounts and enable order communications.</li>
+          <li><strong>Location Data:</strong> We collect precise or approximate real-time location data from your mobile
+            device. This is crucial for matching customers with nearby vendors, estimating delivery times, and tracking
+            active delivery orders.</li>
+          <li><strong>Device Information:</strong> We collect technical parameters such as device type, brand, hardware
+            model, operating system version, and unique device identifiers to optimize app performance.</li>
+          <li><strong>Usage Data:</strong> We track information about your interactions with the App, including products
+            viewed, orders placed, order history, and interface clicks.</li>
+          <li><strong>Payment Information:</strong> For vendors, we collect and store their UPI ID to process
+            settlements. For customers, we collect the selected payment method (e.g., Cash on Delivery or digital
+            methods) but do not store sensitive card or bank details.</li>
+          <li><strong>Verification Documents (Vendors Only):</strong> We collect Aadhaar card details and photo uploads
+            from vendors. This information is gathered solely to complete identity verification and ensure platform
+            safety.</li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">3</span>How We Use Your Information</h3>
+        <p>We use the gathered information for the following specific purposes:</p>
+        <ul>
+          <li>To facilitate and process transactions, order placements, and delivery logistics.</li>
+          <li>To connect customers with nearby vendors and assign delivery partners for order pickups.</li>
+          <li>To verify vendor credentials and identity using their uploaded Aadhaar documents to prevent fraud.</li>
+          <li>To send real-time order status notifications, updates, and OTPs via SMS or in-app alerts.</li>
+          <li>To analyze app performance and usage trends to continuously improve user experience.</li>
+          <li>To resolve customer disputes, handle payment settlements, and address support queries.</li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">4</span>Information Sharing</h3>
+        <p>Your privacy is of utmost importance to us. We share information only under the following strictly defined
+          conditions:</p>
+        <p><strong>Order Fulfillment:</strong> We share the customer's name, phone number, and delivery address with the
+          matched vendor and delivery partner to enable proper packaging, pickup, navigation, and delivery of orders.
+        </p>
+        <p><strong>No Commercial Sale:</strong> We do NOT sell, rent, or trade your personal data to any third-party
+          advertisers or commercial entities.</p>
+        <p><strong>Legal Requirements:</strong> We may disclose user information to government agencies, courts, or law
+          enforcement authorities if required by Indian law, including the Information Technology Act and the Digital
+          Personal Data Protection (DPDP) Act, 2023.</p>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">5</span>Data Storage and Security</h3>
+        <p>All data collected through the BLINKO platform is stored securely on Supabase servers. We employ
+          industry-standard encryption, firewalls, and secure access protocols to safeguard your personal credentials
+          and documents.</p>
+        <p>We retain your personal data for as long as your account remains active or as needed to comply with our legal
+          obligations. You may request the deletion of your account and personal data at any time by emailing us at
+          <strong>trinayanmahanta029@gmail.com</strong>.
+        </p>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">6</span>Location Data</h3>
+        <div class="highlight-box">
+          <p>Important Notice on Background Location: Location data is accessed and processed only while the App is
+            actively running or executing an active order. Location is used exclusively to facilitate order estimation,
+            seller discovery, and navigation tracking. It is never shared with third-party advertisers.</p>
+        </div>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">7</span>User Rights</h3>
+        <p>Pursuant to the Indian Information Technology Act, 2000 and the Digital Personal Data Protection (DPDP) Act,
+          2023, you possess the following rights regarding your data:</p>
+        <ul>
+          <li><strong>Right to Access:</strong> You can view your profile data and transaction histories within the App.
+          </li>
+          <li><strong>Right to Rectification:</strong> You can correct or update inaccurate profile details.</li>
+          <li><strong>Right to Erasure:</strong> You can request that we delete your personal information and deactivate
+            your account permanently by contacting our support email.</li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">8</span>Children's Privacy</h3>
+        <p>Blinko is not intended for use by individuals under the age of 18. We do not knowingly collect personal
+          information from minors. If we discover that a user under 18 has provided us with personal information, we
+          will delete it immediately from our servers.</p>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">9</span>Policy Updates</h3>
+        <p>We may modify this Privacy Policy from time to time. When we make changes, we will update the "Effective
+          Date" at the top of the policy and notify you through in-app banners or alerts before the changes take effect.
+        </p>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">10</span>Contact Us</h3>
+        <p>For any queries, data removal requests, or grievances related to this policy, please contact our Grievance
+          Officer:</p>
+        <p><strong>Owner:</strong> Trinayan Mahanta<br>
+          <strong>Email:</strong> trinayanmahanta029@gmail.com<br>
+          <strong>Country:</strong> India
+        </p>
+      </div>
+    </div>
+
+    <!-- PAGE 2: TERMS OF SERVICE -->
+    <div id="content-terms" class="legal-content">
+      <h2 class="section-title">Terms of Service</h2>
+
+      <div class="subsection">
+        <h3><span class="num">1</span>Acceptance of Terms</h3>
+        <p>By downloading, installing, or registering an account on any of the three BLINKO mobile applications
+          (Customer, Vendor, or Delivery Partner), you agree to comply with and be legally bound by these Terms of
+          Service ("Terms"). If you do not agree to these Terms, you must immediately uninstall the App and cease using
+          our services.</p>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">2</span>User Eligibility</h3>
+        <p>You must be at least 18 years of age and reside in India to register and transact on the BLINKO platform. By
+          creating an account, you represent and warrant that you have the legal capacity to enter into a binding
+          contract under the Indian Contract Act, 1872.</p>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">3</span>Customer Terms</h3>
+        <ul>
+          <li><strong>Binding Orders:</strong> All orders placed on the App are final and binding. Once a vendor accepts
+            an order, the customer is contractually obligated to receive and pay for the items.</li>
+          <li><strong>Delivery Address:</strong> Customers must provide an accurate and complete delivery address.
+            BLINKO is not liable for delayed or failed deliveries resulting from incorrect location details.</li>
+          <li><strong>Payments:</strong> For Cash on Delivery (COD) orders, customers must have the exact invoice amount
+            ready in cash or UPI transfer upon the delivery partner's arrival.</li>
+          <li><strong>Cancellation Policy:</strong> Orders cannot be cancelled once preparation begins at the vendor's
+            outlet. In case of cancellation before preparation, a processing fee may apply.</li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">4</span>Vendor Terms</h3>
+        <ul>
+          <li><strong>Product Details:</strong> Vendors must ensure that all product descriptions, prices, images, stock
+            availability, and specifications listed on the App are accurate and up to date.</li>
+          <li><strong>Verification:</strong> To sell on BLINKO, vendors must upload a valid Aadhaar card for identity
+            verification. Accounts will remain suspended until successfully verified by our compliance team.</li>
+          <li><strong>Fulfillment:</strong> Vendors must accept and prepare confirmed orders promptly. Repetitive
+            rejections or delays may lead to penalties or store deactivation.</li>
+          <li><strong>Service Fees:</strong> BLINKO charges customers a delivery fee to cover transport costs. BLINKO
+            retains this delivery fee, while product payments (excluding commission, if applicable) are settled with the
+            vendor.</li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">5</span>Delivery Partner Terms</h3>
+        <ul>
+          <li><strong>Eligibility:</strong> Delivery partners must be 18 years or older, own a valid mode of transport,
+            and have a smartphone to operate the partner application.</li>
+          <li><strong>Duty of Care:</strong> Delivery partners are responsible for picking up orders from vendors and
+            delivering them safely, securely, and in a timely manner to customers.</li>
+          <li><strong>Payouts:</strong> Delivery partners earn a standard fee of 10% of the total order value for each
+            successfully completed delivery transaction. Payouts are computed and settled periodically.</li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">6</span>Prohibited Activities</h3>
+        <p>Users are strictly prohibited from engaging in the following actions on the platform:</p>
+        <ul>
+          <li>Placing fake, speculative, or fraudulent orders.</li>
+          <li>Initiating fraudulent payments or exploiting system bugs to bypass payments.</li>
+          <li>Listing, selling, or attempting to deliver prohibited, hazardous, or illegal goods under Indian law.</li>
+          <li>Harassing, threatening, or abusing customers, vendors, delivery partners, or BLINKO staff.</li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">7</span>Limitation of Liability</h3>
+        <p>BLINKO operates as an intermediary connecting customers, independent vendors, and independent delivery
+          partners. We do not manufacture, prepare, store, or test the products sold on the platform. Consequently,
+          BLINKO, ZenX, and Trinayan Mahanta shall not be liable for the quality, safety, legality, or freshness of
+          products, or for any conduct, delays, or traffic incidents involving delivery partners.</p>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">8</span>Governing Law and Jurisdiction</h3>
+        <p>These Terms shall be governed by and construed in accordance with the laws of India. Any disputes arising out
+          of or in connection with these Terms or the use of the App shall be subject to the exclusive jurisdiction of
+          the competent courts in Guwahati, Assam, India.</p>
+      </div>
+
+      <div class="subsection">
+        <h3><span class="num">9</span>Dispute Resolution</h3>
+        <p>In case of any grievances, complaints, or transaction disputes, please email us directly at
+          <strong>trinayanmahanta029@gmail.com</strong>. We will make reasonable efforts to investigate and resolve your
+          issues within 7 business days.
+        </p>
+      </div>
+    </div>
+
+    <!-- PAGE 3: CONTACT US -->
+    <div id="content-contact" class="legal-content">
+      <h2 class="section-title">Contact Us</h2>
+      <div class="subsection">
+        <p>If you have any questions about our Privacy Policy, Terms of Service, or require technical support or account
+          deletion, please get in touch with us. We are here to help you.</p>
+
+        <div class="contact-card">
+          <h4>Blinko Support Desk</h4>
+          <p>Reach out to the BLINKO operations team and our Grievance Officer directly.</p>
+          <p style="margin-bottom: 6px;"><strong>Company:</strong> ZenX</p>
+          <p style="margin-bottom: 6px;"><strong>Owner:</strong> Trinayan Mahanta</p>
+          <p style="margin-bottom: 20px;"><strong>Email:</strong> blinkosupport@gmail.com</p>
+          <a href="mailto:blinkosupport@gmail.com" class="contact-btn">Send Email Notice</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 BLINKO. All rights reserved.</p>
+      <p>Company: ZenX | Owner: Trinayan Mahanta</p>
+      <p>Support: <a href="mailto:blinkosupport@gmail.com">blinkosupport@gmail.com</a></p>
+    </div>
+  </footer>
+
+  <!-- View Switching JS Script -->
+  <script>
+    function switchTab(tabId) {
+      // 1. Get all tabs and content elements
+      const contentPrivacy = document.getElementById('content-privacy');
+      const contentTerms = document.getElementById('content-terms');
+      const contentContact = document.getElementById('content-contact');
+
+      const btnPrivacy = document.getElementById('btn-privacy');
+      const btnTerms = document.getElementById('btn-terms');
+      const btnContact = document.getElementById('btn-contact');
+
+      const heroTitle = document.getElementById('hero-title');
+
+      // 2. Hide all contents
+      contentPrivacy.classList.remove('active');
+      contentTerms.classList.remove('active');
+      contentContact.classList.remove('active');
+
+      // 3. Remove active classes from buttons
+      btnPrivacy.classList.remove('active');
+      btnTerms.classList.remove('active');
+      btnContact.classList.remove('active');
+
+      // 4. Show the selected content and activate tab button
+      if (tabId === 'privacy') {
+        contentPrivacy.classList.add('active');
+        btnPrivacy.classList.add('active');
+        heroTitle.innerText = "Privacy Policy";
+        window.history.pushState(null, "", "/privacy");
+      } else if (tabId === 'terms') {
+        contentTerms.classList.add('active');
+        btnTerms.classList.add('active');
+        heroTitle.innerText = "Terms of Service";
+        window.history.pushState(null, "", "/terms");
+      } else if (tabId === 'contact') {
+        contentContact.classList.add('active');
+        btnContact.classList.add('active');
+        heroTitle.innerText = "Contact Support";
+        window.history.pushState(null, "", "/contact");
+      }
+
+      // Scroll smoothly back to top of content
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    // Initialize page view based on pathname or hash
+    function initView() {
+      const path = window.location.pathname.toLowerCase();
+      const hash = window.location.hash.toLowerCase();
+
+      if (path.includes('terms') || hash === '#terms') {
+        switchTab('terms');
+      } else if (path.includes('contact') || hash === '#contact') {
+        switchTab('contact');
+      } else {
+        switchTab('privacy'); // default
+      }
+    }
+
+    // Run on load
+    window.addEventListener('load', initView);
+    // Support browser back/forward buttons
+    window.addEventListener('popstate', initView);
+  </script>
+</body>
+
+</html>
